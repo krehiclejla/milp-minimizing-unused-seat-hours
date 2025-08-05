@@ -1,0 +1,282 @@
+course_code,day,start,end,enrollment,room,room_capacity
+AID101.1,Tue,09:00,11:50,42,A B.16 - VACD Drawing Studio,45
+AID304.1,Thu,14:00,16:50,35,A B.1 - VACD Multimedia Studio,35
+ARCH100.1,Wed,09:00,11:50,20,B F1.2 - Class/ECON Lab,20
+ARCH101.1,Mon,09:00,11:50,21,A F1.3 - Computer Lab,25
+ARCH102.1,Wed,12:00,12:50,65,A F1.26,65
+ARCH106.1,Fri,09:00,11:50,51,A F2.13,55
+ARCH107.1,Mon,10:00,11:50,34,A B.1 - VACD Multimedia Studio,35
+ARCH108.1,Thu,09:00,11:50,19,RC1.4 - Computer Laboratory,20
+ARCH108.2,Thu,09:00,11:50,19,A F2.16 - Architecture Studio,20
+ARCH109.1,Mon,13:00,14:50,22,A F3.8 - Big Architecture Studio,25
+ARCH109.2,Mon,13:00,14:50,22,A F1.3 - Computer Lab,25
+ARCH110.1,Thu,13:00,14:50,19,A F2.16 - Architecture Studio,20
+ARCH201.1,Tue,09:00,14:50,13,A B.8 - Fabrication Lab,30
+ARCH201.2,Tue,09:00,14:50,13,B F1.1 FBA Graduate Seminar Room,30
+ARCH202.1,Tue,09:00,14:50,16,RC1.3 - GSM and Network Laboratories,20
+ARCH202.2,Tue,09:00,14:50,16,A B.2 - EE Lab,25
+ARCH202.3,Tue,09:00,14:50,16,B F1.2 - Class/ECON Lab,20
+ARCH208.1,Thu,09:00,11:50,36,B F2.14,40
+ARCH208.2,Thu,12:00,14:50,36,B F2.1,40
+ARCH209.1,Mon,13:00,14:50,59,B F1.25 Computer Lab,60
+ARCH210.1,Mon,09:00,10:50,47,A F3.10 - Architecture Classroom,50
+ARCH211.1,Thu,09:00,10:50,38,B F1.16,40
+ARCH216.1,Fri,10:00,11:50,15,A F2.16 - Architecture Studio,20
+ARCH216-6.1,Fri,10:00,11:50,15,B F2.27 Creative Writing and Translation Studio,18
+ARCH303.1,Wed,09:00,14:50,14,RC1.3 - GSM and Network Laboratories,20
+ARCH303.2,Wed,09:00,14:50,14,B F2.27 Creative Writing and Translation Studio,18
+ARCH304.1,Wed,09:00,14:50,12,RC1.5 - Electronic Laboratory,30
+ARCH304.2,Wed,09:00,14:50,12,RC1.4 - Computer Laboratory,20
+ARCH307.1,Fri,09:00,10:50,48,A F3.10 - Architecture Classroom,50
+ARCH308.1,Thu,13:00,14:50,43,B F1.10 Class/ART Studio,45
+ARCH311.1,Mon,13:00,14:50,4,A F2.16 - Architecture Studio,20
+ARCH357.1,Thu,13:00,14:50,20,RC1.3 - GSM and Network Laboratories,20
+ARCH358.1,Mon,13:00,14:50,24,A B.8 - Fabrication Lab,30
+ARCH360.1,Fri,14:00,15:50,40,B F1.16,40
+ARCH403.1,Mon,11:00,12:50,34,RC1.6 - Physics Laboratory,50
+ARCH405.1,Tue,09:00,14:50,7,RC1.4 - Computer Laboratory,20
+ARCH412.1,Mon,13:00,14:50,19,RC1.3 - GSM and Network Laboratories,20
+ARCH414.1,Thu,11:00,12:50,26,A F1.4 - Class/Laboratory,30
+BIO305.1,Thu,09:00,11:50,18,A F1.18 - Computer Lab,25
+BIO306.1,Wed,09:00,11:50,23,A F2.8 - Drawing Studio,25
+BIO312.1,Mon,09:00,10:50,14,B F2.27 Creative Writing and Translation Studio,18
+BIO404.1,Tue,09:00,11:50,21,A F2.8 - Drawing Studio,25
+BIO407.1,Wed,15:00,17:50,8,A B.13 - Class/PSY Lab,12
+BIO424.1,Thu,12:00,14:50,21,A B.2 - EE Lab,25
+BOS111.1,Mon,10:00,11:50,67,A F3.7 - Small Architecture Studio & A F3.10 - Architecture Classroom,70
+BOS111.2,Mon,13:00,14:50,67,A F2.3,70
+BOS112.1,Tue,14:00,15:50,48,A F1.25,50
+BOS112.2,Mon,10:00,11:50,48,A F1.25,50
+BOS112.3,Mon,13:00,14:50,48,A F3.10 - Architecture Classroom,50
+CS103.1,Mon,15:00,17:50,128,B F2.15 - Amphitheater II,154
+CS103.2,Tue,13:00,15:50,128,B F2.15 - Amphitheater II,154
+CS105.1,Wed,11:00,13:50,121,B F2.15 - Amphitheater II,154
+CS105.2,Tue,15:00,17:50,121,B F1.23 - Amphitheater I,154
+CS207.1,Thu,09:00,11:50,7,A F3.7 - Small Architecture Studio,30
+CS207.2,Mon,12:00,14:50,7,A F2.8 - Drawing Studio,25
+CS303.1,Tue,09:00,11:50,29,A F1.4 - Class/Laboratory,30
+CS304.1,Mon,09:00,11:50,140,B F2.15 - Amphitheater II,154
+CS306.1,Tue,12:00,14:50,154,B F1.23 - Amphitheater I,154
+CS308.1,Mon,16:00,18:50,110,A F2.14 - Amphitheater II,160
+CS310.1,Wed,12:00,14:50,100,B F1.23 - Amphitheater I,154
+CS314.1,Wed,12:00,14:50,44,B F1.35 FBA Conference Room,45
+CS404.1,Fri,09:00,11:50,20,RC1.3 - GSM and Network Laboratories,20
+CS413.1,Wed,16:00,18:50,25,A F1.3 - Computer Lab,25
+CS417.1,Wed,09:00,11:50,30,A F1.4 - Class/Laboratory,30
+CS427.1,Mon,12:00,14:50,20,B F1.2 - Class/ECON Lab,20
+CULT101.1,Tue,09:00,10:50,55,A F2.13,55
+CULT101.2,Tue,11:00,12:50,55,A F2.13,55
+ECON108.1,Thu,13:00,14:50,21,A F1.3 - Computer Lab,25
+ECON112.1,Mon,12:00,14:50,79,B F2.16,80
+ECON112.2,Mon,12:00,14:50,79,B F2.17,80
+ECON202.1,Wed,15:00,17:50,34,A B.1 - VACD Multimedia Studio,35
+ECON202.2,Wed,15:00,17:50,34,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+ECON204.1,Thu,09:00,11:50,40,B F1.24 (MAC Studio),40
+ECON221.1,Tue,13:00,15:50,30,B F2.1,40
+ECON221.2,Tue,13:00,15:50,30,B F1.17,45
+ECON311.1,Thu,12:00,14:50,19,B F1.2 - Class/ECON Lab,20
+ECON320.1,Tue,09:00,11:50,6,A B.13 - Class/PSY Lab,12
+ECON404.1,Wed,15:00,17:50,9,RC1.3 - GSM and Network Laboratories,20
+ECON430.1,Thu,15:00,17:50,12,B F2.27 Creative Writing and Translation Studio,18
+EDU102.1,Tue,12:00,14:50,3,B F2.27 Creative Writing and Translation Studio,18
+EDU103.1,Tue,12:00,14:50,57,B F1.25 Computer Lab,60
+EDU323.1,Mon,15:00,17:50,12,A B.13 - Class/PSY Lab,12
+EE301.1,Thu,17:00,19:50,13,A F2.16 - Architecture Studio,20
+EE305.1,Tue,09:00,11:50,32,B F2.8,35
+EE321.1,Tue,13:00,15:50,11,A F2.8 - Drawing Studio,25
+EE325.1,Wed,09:00,11:50,69,B F2.16,80
+EE422.1,Tue,09:00,11:50,8,B F2.27 Creative Writing and Translation Studio,18
+EE429.1,Mon,15:00,17:50,16,B F2.27 Creative Writing and Translation Studio,18
+ELIT100.1,Tue,12:00,14:50,33,B F2.14,40
+ELIT100.2,Mon,09:00,11:50,33,B F2.8,35
+ELIT100.3,Mon,09:00,11:50,33,B F1.17,45
+ELIT100.4,Wed,09:00,11:50,33,A B.1 - VACD Multimedia Studio,35
+ELIT100.5,Thu,09:00,11:50,33,B F1.22,45
+ELIT100.6,Mon,09:00,11:50,33,B F2.2,35
+ELIT100.7,Thu,09:00,11:50,33,B F2.8,35
+ELIT103.1,Wed,09:00,10:50,24,A F1.3 - Computer Lab,25
+ELIT103.2,Wed,12:00,13:50,24,A B.2 - EE Lab,25
+ELIT200.1,Thu,09:00,11:50,33,B F2.2,35
+ELIT200.10,Mon,12:00,14:50,33,B F1.17,45
+ELIT200.11,Wed,12:00,14:50,33,B F2.2,35
+ELIT200.12,Tue,12:00,14:50,33,B F2.8,35
+ELIT200.13,Mon,12:00,14:50,33,B F1.16,40
+ELIT200.14,Thu,12:00,14:50,33,A F3.10 - Architecture Classroom,50
+ELIT200.2,Mon,15:00,17:50,33,B F2.2,35
+ELIT200.3,Fri,14:00,16:50,33,A B.1 - VACD Multimedia Studio,35
+ELIT200.4,Thu,10:00,12:50,33,A B.1 - VACD Multimedia Studio,35
+ELIT200.5,Fri,14:00,16:50,33,B F2.2,35
+ELIT200.6,Mon,14:00,16:50,33,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+ELIT200.7,Mon,09:00,11:50,33,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+ELIT200.8,Tue,09:00,11:50,33,B F1.35 FBA Conference Room,45
+ELIT200.9,Thu,12:00,14:50,33,B F2.8,35
+ELIT201.1,Wed,12:00,14:50,45,A B.16 - VACD Drawing Studio,45
+ELIT203.1,Mon,12:00,14:50,30,A F3.7 - Small Architecture Studio,30
+ELIT208.1,Tue,09:00,11:50,72,B F2.16,80
+ELIT401.1,Fri,14:00,16:50,6,A B.13 - Class/PSY Lab,12
+ELIT406.1,Thu,12:00,14:50,31,B F2.2,35
+ELIT413.1,Thu,09:00,11:50,7,A B.13 - Class/PSY Lab,12
+ELIT415.1,Tue,12:00,14:50,13,A F1.4 - Class/Laboratory,30
+ELT105.1,Mon,09:00,11:50,59,B F1.25 Computer Lab,60
+ELT212.1,Tue,12:00,14:50,15,RC1.5 - Electronic Laboratory,30
+ELT322.1,Tue,15:00,17:50,15,B F2.27 Creative Writing and Translation Studio,18
+ELT323.1,Wed,15:00,17:50,36,B F1.16,40
+ELT370.1,Wed,12:00,13:50,1,B F1.1 FBA Graduate Seminar Room,30
+ELT371.1,Wed,12:00,13:50,2,B F1.17,45
+ELT471.1,Wed,12:00,13:50,3,A F1.4 - Class/Laboratory,30
+ELT571.1,Wed,12:00,13:50,2,A B.13 - Class/PSY Lab,12
+ENS201.1,Thu,09:00,11:50,19,RC1.3 - GSM and Network Laboratories,20
+ENS203.1,Tue,09:00,11:50,151,B F1.23 - Amphitheater I,154
+ENS204.1,Mon,09:00,11:50,12,A B.13 - Class/PSY Lab,12
+ENS206.1,Mon,15:00,17:50,20,A F2.16 - Architecture Studio,20
+ENS207-6.1,Fri,09:00,09:50,28,A F1.4 - Class/Laboratory,30
+ENS209-3/6.1,Tue,17:00,19:50,40,B F1.16,40
+ENS211.1,Tue,17:00,19:50,26,A F1.4 - Class/Laboratory,30
+IBF105.1,Mon,16:00,17:50,53,A F2.13,55
+IBF205.1,Wed,11:00,13:50,58,B F1.25 Computer Lab,60
+IBF205.2,Wed,11:00,13:50,58,B F1.9,60
+IBF208.1,Mon,09:00,11:50,38,B F2.14,40
+IBF208.2,Mon,15:00,17:50,38,B F1.24 (MAC Studio),40
+IBF310.1,Wed,09:00,11:50,54,A F2.13,55
+IBF401.1,Mon,12:00,14:50,34,B F2.8,35
+IBF407.1,Thu,15:00,17:50,10,A B.13 - Class/PSY Lab,12
+IBF409.1,Wed,12:00,14:50,16,A F2.16 - Architecture Studio,20
+IBF410.1,Wed,15:00,17:50,29,A F1.4 - Class/Laboratory,30
+IE303.1,Thu,13:00,15:50,84,B F1.23 - Amphitheater I,154
+IE305.1,Thu,13:00,14:50,6,A B.13 - Class/PSY Lab,12
+IE307.1,Tue,15:00,17:50,14,A F2.16 - Architecture Studio,20
+IE425.1,Mon,12:00,14:50,7,A B.13 - Class/PSY Lab,12
+IR100.1,Thu,13:00,14:50,77,B F2.16,80
+IR101.1,Wed,14:00,16:50,95,B F2.15 - Amphitheater II,154
+IR212.1,Tue,12:00,14:50,23,A F1.3 - Computer Lab,25
+IR213.1,Mon,15:00,17:50,14,B F1.2 - Class/ECON Lab,20
+IR214.1,Wed,12:00,14:50,16,A F3.8 - Big Architecture Studio,25
+IR216.1,Mon,12:00,14:50,11,A B.2 - EE Lab,25
+IR304.1,Mon,12:00,14:50,25,A F1.18 - Computer Lab,25
+IR305.1,Thu,13:00,15:50,25,A F2.8 - Drawing Studio,25
+IR467.1,Thu,09:00,11:50,16,B F1.2 - Class/ECON Lab,20
+IR472.1,Tue,12:00,14:50,11,A B.16 - VACD Drawing Studio,45
+IR478.1,Tue,09:00,11:50,9,A F3.8 - Big Architecture Studio,25
+ITA101.1,Wed,09:00,11:50,38,B F2.14,40
+ITA102.1,Fri,10:00,12:50,7,A B.13 - Class/PSY Lab,12
+LAW104.1,Tue,09:00,11:50,42,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+LAW106.1,Fri,09:00,11:50,43,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+LAW118.1,Tue,12:00,15:50,47,A F3.10 - Architecture Classroom,50
+LAW120.1,Thu,09:00,11:50,37,B F2.1,40
+LAW202.1,Wed,17:00,19:50,62,A F1.26,65
+LAW204.1,Thu,15:00,18:50,50,A F1.25,50
+LAW206.1,Tue,12:00,14:50,40,B F1.24 (MAC Studio),40
+LAW210.1,Tue,17:00,20:50,51,A F2.13,55
+LAW218.1,Wed,09:00,11:50,47,A F1.25,50
+LAW242.1,Thu,12:00,14:50,42,A B.16 - VACD Drawing Studio,45
+LAW302.1,Fri,09:00,11:50,48,RC.G1 - GBE Laboratory I,50
+LAW310.1,Mon,09:00,12:50,48,RC.G1 - GBE Laboratory I,50
+LAW316.1,Wed,12:00,15:50,41,B F1.22,45
+LAW333.1,Thu,09:00,11:50,44,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+LAW402.1,Tue,15:00,17:50,22,A F1.3 - Computer Lab,25
+LAW406.1,Fri,14:00,17:50,22,A F1.3 - Computer Lab,25
+LAW408.1,Tue,09:00,11:50,22,A F1.3 - Computer Lab,25
+LAW416.1,Mon,15:00,18:50,23,A F1.3 - Computer Lab,25
+LAW443.1,Tue,12:00,14:50,15,B F1.10 Class/ART Studio,45
+MAC102.1,Tue,15:00,17:50,8,A B.13 - Class/PSY Lab,12
+MAN102.1,Fri,09:00,11:50,92,B F1.23 - Amphitheater I,154
+MAN105.1,Mon,16:00,17:50,75,B F2.16,80
+MAN302.1,Tue,12:00,14:50,29,A F3.7 - Small Architecture Studio,30
+MAN303.1,Wed,10:00,12:50,46,A F3.10 - Architecture Classroom,50
+MAN304.1,Thu,09:00,11:50,52,A F2.13,55
+MAN328.1,Thu,09:00,11:50,12,B F2.27 Creative Writing and Translation Studio,18
+MAN332.1,Tue,17:00,20:50,48,A F1.25,50
+MAN352.1,Fri,14:00,16:50,80,B F2.17,80
+MAN402.1,Tue,09:00,11:50,33,B F1.10 Class/ART Studio,45
+MAN406.1,Fri,09:00,11:50,16,B F1.2 - Class/ECON Lab,20
+MAN443.1,Tue,12:00,14:50,15,A F2.16 - Architecture Studio,20
+MAN453.1,Wed,12:00,14:50,21,A F2.8 - Drawing Studio,25
+MATH100.1,Tue,09:00,11:50,97,B F2.15 - Amphitheater II,154
+MATH100.2,Mon,09:00,11:50,97,B F1.23 - Amphitheater I,154
+MATH101.1,Wed,17:00,19:50,110,B F1.23 - Amphitheater I,154
+MATH101.2,Wed,16:00,16:50,110,B F1.23 - Amphitheater I,154
+MATH102.1,Mon,09:00,09:50,141,A F2.14 - Amphitheater II,160
+MATH205.1,Wed,15:00,17:50,118,A F2.14 - Amphitheater II,160
+MATH207.1,Mon,12:00,14:50,16,RC1.4 - Computer Laboratory,20
+MATH209.1,Thu,09:00,11:50,82,B F2.15 - Amphitheater II,154
+MATH209.2,Mon,12:00,14:50,82,B F1.23 - Amphitheater I,154
+MATH306.1,Wed,13:00,15:50,33,B F2.8,35
+ME206.1,Wed,10:00,12:50,12,A B.8 - Fabrication Lab,30
+ME211.1,Mon,12:00,14:50,12,B F2.27 Creative Writing and Translation Studio,18
+ME304.1,Thu,15:00,17:50,19,B F1.2 - Class/ECON Lab,20
+ME411.1,Tue,12:00,14:50,8,A B.13 - Class/PSY Lab,12
+NS103.1,Wed,09:00,11:50,18,A F2.16 - Architecture Studio,20
+NS112.1,Thu,09:00,10:50,111,B F1.23 - Amphitheater I,154
+NS122.1,Tue,14:00,16:50,69,A F2.3,70
+NS207.1,Tue,09:00,11:50,20,A F2.16 - Architecture Studio,20
+NS209.1,Tue,09:00,11:50,31,B F2.2,35
+POLS101.1,Wed,09:00,11:50,69,A F2.3,70
+POLS211.1,Mon,09:00,11:50,37,B F1.16,40
+POLS302.1,Tue,15:00,17:50,14,RC1.4 - Computer Laboratory,20
+POLS304.1,Wed,12:00,14:50,22,A F1.3 - Computer Lab,25
+POLS499.1,Wed,16:00,17:50,1,B F2.27 Creative Writing and Translation Studio,18
+PSY103.1,Fri,13:00,15:50,47,A F1.25,50
+PSY103.2,Fri,09:00,11:50,47,A F1.25,50
+PSY105.1,Fri,09:00,11:50,32,A B.1 - VACD Multimedia Studio,35
+PSY105.2,Fri,09:00,11:50,32,B F2.2,35
+PSY303.1,Mon,09:00,11:50,70,A F2.3,70
+PSY308.1,Mon,15:00,17:50,65,A F1.26,65
+PSY310.1,Thu,09:00,11:50,45,A B.16 - VACD Drawing Studio,45
+PSY311.1,Mon,09:00,11:50,34,B F1.10 Class/ART Studio,45
+PSY312.1,Tue,13:00,15:50,41,A F2.8 - Drawing Studio & A F2.16 - Architecture Studio,45
+PSY329.1,Thu,17:00,19:50,32,A B.1 - VACD Multimedia Studio,35
+PSY336.1,Mon,12:00,14:50,43,A B.16 - VACD Drawing Studio,45
+PSY402.1,Wed,09:00,11:50,38,B F1.24 (MAC Studio),40
+PSY406.1,Wed,15:00,17:50,33,B F2.14,40
+PSY412.1,Tue,10:00,12:50,35,A B.1 - VACD Multimedia Studio,35
+PSY414.1,Fri,15:00,17:50,42,A B.16 - VACD Drawing Studio,45
+PSY424.1,Thu,12:00,14:50,36,B F1.24 (MAC Studio),40
+PSY457.1,Thu,15:00,17:50,53,A F2.13,55
+PSY458.1,Tue,15:00,17:50,28,A F3.7 - Small Architecture Studio,30
+PSY490.1,Tue,09:00,11:50,15,A F1.18 - Computer Lab,25
+PSY496.1,Wed,09:00,11:50,8,A B.13 - Class/PSY Lab,12
+SE211.1,Mon,15:00,17:50,120,B F1.23 - Amphitheater I,154
+SE308.1,Wed,09:00,11:50,67,A F3.7 - Small Architecture Studio & A F3.10 - Architecture Classroom,70
+SE308.2,Tue,12:00,14:50,67,A F3.7 - Small Architecture Studio & A F3.10 - Architecture Classroom,70
+SE407.1,Tue,15:00,17:50,62,A F1.26,65
+SOC102.1,Thu,15:00,17:50,69,A F2.3,70
+SOC311.1,Fri,14:00,16:50,7,B F2.27 Creative Writing and Translation Studio,18
+SPS312.1,Wed,15:00,17:50,9,RC1.4 - Computer Laboratory,20
+TLT214.1,Wed,12:00,14:50,3,B F1.2 - Class/ECON Lab,20
+TURK111.1,Fri,10:00,11:50,52,A F1.26,65
+TURK111.2,Fri,15:00,16:50,52,A F2.13,55
+TURK112.1,Mon,11:00,12:50,38,B F1.24 (MAC Studio),40
+TURK112.2,Tue,10:00,11:50,38,B F1.16,40
+TURK112.3,Tue,14:00,15:50,38,B F1.16,40
+TURK112.4,Wed,11:00,12:50,38,B F1.16,40
+TURK112.5,Mon,11:00,12:50,38,B F2.1,40
+TURK112.6,Wed,14:00,15:50,38,B F1.24 (MAC Studio),40
+TURK112.7,Mon,15:00,16:50,38,B F1.16,40
+TURK112.8,Thu,13:00,14:50,38,B F1.16,40
+TURK112.9,Fri,10:00,11:50,38,B F1.16,40
+VA104.1,Wed,12:00,14:50,34,A B.1 - VACD Multimedia Studio,35
+VA104.2,Tue,13:00,15:50,34,B F2.2,35
+VA211.1,Wed,09:00,11:50,36,B F2.1,40
+VA211.2,Fri,09:00,11:50,36,B F1.24 (MAC Studio),40
+VA217.1,Tue,15:00,17:50,35,A B.1 - VACD Multimedia Studio,35
+VA217.2,Mon,14:00,16:50,35,A B.1 - VACD Multimedia Studio,35
+VA217.3,Wed,15:00,17:50,35,B F2.2,35
+VA304.1,Thu,15:00,17:50,44,A B.16 - VACD Drawing Studio,45
+VA306.1,Tue,15:00,17:50,45,A B.16 - VACD Drawing Studio,45
+VA306.2,Mon,09:00,11:50,45,A B.16 - VACD Drawing Studio,45
+VA310.1,Tue,09:00,11:50,43,B F1.22,45
+VA312.1,Thu,09:00,11:50,41,B F1.10 Class/ART Studio,45
+VA312.2,Fri,09:00,11:50,41,A B.16 - VACD Drawing Studio,45
+VA314.1,Thu,12:00,14:50,23,A F3.8 - Big Architecture Studio,25
+VA315.1,Tue,12:00,14:50,15,A F1.18 - Computer Lab,25
+VA323.1,Mon,15:00,17:50,26,A F1.4 - Class/Laboratory,30
+VA323.1,Fri,12:00,14:50,26,A F1.4 - Class/Laboratory,30
+VA324.1,Fri,15:00,17:50,78,B F2.16,80
+VA334.1,Fri,09:00,11:50,52,A F3.7 - Small Architecture Studio & A F3.8 - Big Architecture Studio,55
+VA341.1,Wed,09:00,11:50,44,A B.16 - VACD Drawing Studio,45
+VA406.1,Wed,15:00,17:50,45,B F1.35 FBA Conference Room,45
+VA416.1,Mon,09:00,11:50,24,A F2.8 - Drawing Studio,25
+VA443.1,Tue,09:00,11:50,37,B F1.24 (MAC Studio),40
+VA451.1,Mon,12:00,14:50,32,B F2.2,35
+VA452.1,Thu,09:00,11:50,28,RC1.5 - Electronic Laboratory,30
+VA455.1,Wed,12:00,14:50,23,A F1.18 - Computer Lab,25
